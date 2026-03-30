@@ -1,0 +1,17 @@
+model_name: smolvlm2
+model_id: HuggingFaceTB/SmolVLM2-2.2B-Instruct
+manifest_path: gt.jsonl
+video_base_dir: dataset/videos
+roi_base_dir: dataset/images
+output_csv_path: results/benchmark_predictions_smolvlm2.csv
+prompt_version: v2
+use_roi_image: false
+num_frames: 12
+clip_seconds: null
+resize_max_side: 512
+save_every: 10
+print_model_output: true
+generation:
+  max_new_tokens: 768
+  do_sample: false
+  temperature: 0.0

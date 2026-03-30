@@ -1,0 +1,8 @@
+numpy
+pandas
+pyyaml
+opencv-python
+pillow
+pytest
+torch
+transformers

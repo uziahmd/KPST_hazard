@@ -1,0 +1,17 @@
+model_name: qwen35
+model_id: Qwen/Qwen3.5-9B
+manifest_path: gt.jsonl
+video_base_dir: dataset/videos
+roi_base_dir: dataset/images
+output_csv_path: results/benchmark_predictions_qwen35.csv
+prompt_version: v2
+use_roi_image: false
+num_frames: 12
+clip_seconds: null
+resize_max_side: 512
+save_every: 10
+print_model_output: true
+generation:
+  max_new_tokens: 768
+  do_sample: true
+  temperature: 0.0
